@@ -1,0 +1,1 @@
+This document intended to document conversion process of MTF tests to MFTF
