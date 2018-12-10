@@ -3,7 +3,7 @@
 2. Deprecate https://github.com/magento/mtf
 
 # Conversion requirements:
-1. All new MFTF tests created based on outdated MTF test must contain this annotation: `<group value="mtf_migrated" />`
+1. All new MFTF tests created based on MTF test must contain this annotation: `<group value="mtf_migrated" />`
 2. MTF test must be marked as migrated by adding `<data name="tag" xsi:type="string">mftf_migrated:yes</data>` to appropriate variation.
 
 **Example:**
