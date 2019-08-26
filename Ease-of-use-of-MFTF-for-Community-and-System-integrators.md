@@ -1,0 +1,1 @@
+# Future of MFTF to simplify CICD and Local env set up
